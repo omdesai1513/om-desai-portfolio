@@ -1,0 +1,39 @@
+body {
+  font-family: Inter, system-ui, sans-serif;
+  margin: 0;
+  color: #2E3440;
+  line-height: 1.6;
+}
+
+.hero {
+  padding: 4rem 2rem;
+  background: #ECEFF4;
+  text-align: center;
+}
+
+.cta a {
+  margin: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid #5E81AC;
+  color: #5E81AC;
+  text-decoration: none;
+}
+
+section {
+  padding: 3rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #2E3440;
+  color: white;
+}
